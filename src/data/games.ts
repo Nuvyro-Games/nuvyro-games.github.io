@@ -22,6 +22,8 @@ export interface Game {
   links?: {
     store?: { label: string; url: string }
     trailer?: { label: string; url: string }
+    /** Player guide (how to play) under /public. */
+    manual?: { label: string; url: string }
     /** Privacy policy page under /public (required by the app stores). */
     privacy?: { label: string; url: string }
     /** Terms of service page under /public (optional for the stores). */
@@ -40,6 +42,7 @@ export const games: Game[] = [
     platforms: ['Android'],
     status: 'in development',
     links: {
+      manual: { label: 'How to play', url: '/games/overdrive/manual/en.html' },
       privacy: { label: 'Privacy policy', url: '/games/overdrive/privacy.html' },
       terms: { label: 'Terms', url: '/games/overdrive/terms.html' },
     },

@@ -52,6 +52,14 @@ export function GameCard({ game }: { game: Game }) {
                 {game.links.trailer.label}
               </a>
             )}
+            {game.links.manual && (
+              <a
+                href={game.links.manual.url}
+                className="rounded-full px-4 py-2 text-sm font-semibold text-space-900 bg-mint-brand transition-colors hover:bg-mint-soft"
+              >
+                {game.links.manual.label}
+              </a>
+            )}
             {game.links.store && (
               <a
                 href={game.links.store.url}

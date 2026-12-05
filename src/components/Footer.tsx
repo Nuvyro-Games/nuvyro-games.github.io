@@ -12,6 +12,7 @@ export function Footer() {
   const socials = site.socials.filter((s) => s.url)
   // Páginas legales de cada juego (privacidad y términos; las piden Google Play y App Store)
   const legal = games.flatMap((g) => [
+    ...(g.links?.manual ? [{ label: `${g.title} manual`, href: g.links.manual.url }] : []),
     ...(g.links?.privacy ? [{ label: `${g.title} privacy`, href: g.links.privacy.url }] : []),
     ...(g.links?.terms ? [{ label: `${g.title} terms`, href: g.links.terms.url }] : []),
   ])

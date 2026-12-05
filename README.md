@@ -26,6 +26,11 @@ Store-required pages (static files in `public/`, copied as-is to `dist/`):
 - Overdrive privacy policy (ES/EN): https://nuvyro-games.github.io/games/overdrive/privacy.html
   (the old URL `/privacy/overdrive/` redirects there).
 - `app-ads.txt` (AdMob, publisher `pub-1574538615730500`): `public/app-ads.txt` → https://nuvyro-games.github.io/app-ads.txt
+- Overdrive game manual (how to play), static HTML + CSS + JS in `public/games/overdrive/manual/`:
+  Spanish https://nuvyro-games.github.io/games/overdrive/manual/ · English https://nuvyro-games.github.io/games/overdrive/manual/en.html.
+  The game's Settings → GAME MANUAL button opens it in the player's language. Screenshots in `manual/img/<lang>/` come from
+  the real game: run `SHOT_LANG=es|en Godot --path . -s tools/capture_manual.gd` in the game project (needs a window and focus),
+  then convert the PNGs with `cwebp -q 78 -resize 540 0`. Sprites and city art in `manual/img/sprites|cities/` are copies of the game assets.
 
 After adding pages, run `yarn gen:sitemap` (Node 24+) to refresh `public/sitemap.xml`.
 

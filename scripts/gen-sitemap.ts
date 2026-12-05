@@ -20,7 +20,12 @@ const lastmod = new Date().toISOString().slice(0, 10)
 const urls = [
   base,
   ...games
-    .flatMap((g) => [g.links?.privacy?.url, g.links?.terms?.url])
+    .flatMap((g) => [
+      g.links?.manual?.url,
+      g.links?.manual?.url.replace(/en\.html$/, ''),
+      g.links?.privacy?.url,
+      g.links?.terms?.url,
+    ])
     .filter((u): u is string => Boolean(u))
     .map((u) => siteUrl(u)!),
 ]

@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Game manual — Overdrive · Nuvyro Games</title>
+<meta name="description" content="How to play Overdrive: controls, fuel, streak and Overdrive, traffic, power-ups, campaign, bosses, Endless mode, garage and shop.">
+<link rel="canonical" href="https://nuvyro-games.github.io/games/overdrive/manual/en.html">
+<link rel="alternate" hreflang="es" href="https://nuvyro-games.github.io/games/overdrive/manual/">
+<link rel="alternate" hreflang="en" href="https://nuvyro-games.github.io/games/overdrive/manual/en.html">
+<link rel="icon" type="image/png" href="/image.png">
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="brand" href="/" aria-label="Nuvyro Games"><img src="/image.png" alt="Nuvyro Games"><span>Overdrive · Manual</span></a>
+  <div class="spacer"></div>
+  <button class="toc-btn" type="button" aria-expanded="false" aria-controls="toc">Contents</button>
+  <nav class="lang" aria-label="Language"><a href="./" hreflang="es">ES</a><a href="en.html" aria-current="page" hreflang="en">EN</a></nav>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <img class="logo" src="img/cities/logo_overdrive.webp" alt="Overdrive">
+    <h1>Game manual</h1>
+    <p class="lead">Everything you need to own the road: how to drive, how to keep your tank from running dry,
+      how to trigger <strong>Overdrive</strong>, what every power-up does, how to beat the bosses and what each currency is for.</p>
+    <div class="chips"><span class="chip">10 cities</span><span class="chip">70 routes</span><span class="chip">10 bosses</span>
+      <span class="chip">7 power-ups</span><span class="chip">31 cars + packs</span><span class="chip">Worldwide ranking</span></div>
+  </div>
+  <div class="shots">
+    <div class="phone sm"><img src="img/en/home.webp" alt="Overdrive home screen" loading="eager"></div>
+    <div class="phone sm"><img src="img/en/overdrive.webp" alt="Race with Overdrive active" loading="eager"></div>
+  </div>
+</div></div>
+
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#start">Start here</a></li>
+    <li><a href="#controls">Controls</a></li>
+    <li><a href="#screen">The race screen</a></li>
+    <li><a href="#fuel">Fuel</a></li>
+    <li><a href="#crashes">Crashes and spin-outs</a></li>
+    <li><a href="#overdrive">Streak and Overdrive</a></li>
+    <li><a href="#traffic">Traffic</a></li>
+    <li><a href="#powerups">Power-ups</a></li>
+    <li><a href="#road">Road and weather</a></li>
+    <li><a href="#campaign">Campaign</a></li>
+    <li><a href="#bosses">Bosses</a></li>
+    <li><a href="#endless">Endless</a></li>
+    <li><a href="#difficulty">Difficulty</a></li>
+    <li><a href="#garage">Garage</a></li>
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#economy">Coins, diamonds and ads</a></li>
+    <li><a href="#settings">Settings</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="start">
+  <p class="kicker">01 · Start here</p>
+  <h2>Your first race in 4 steps</h2>
+  <p class="intro">Overdrive is a top-down arcade racer. Your car accelerates on its own: you only steer to dodge traffic,
+    grab fuel cans and reach the finish of each route.</p>
+  <div class="split">
+    <div class="steps">
+      <div class="card"><h4>Tap CAMPAIGN on the home screen</h4><p>You start in <strong>Sun Harbor</strong>, the free city. Every city has 7 routes: the last one is the duel against its boss.</p></div>
+      <div class="card"><h4>Get ready</h4><p>Before you start, pick the difficulty, your car and up to 2 supplies (optional). Tap <strong>LET'S RACE!</strong></p></div>
+      <div class="card"><h4>Steer, dodge and refuel</h4><p>Fuel keeps dropping. Grab the orange fuel cans and avoid cars, trucks and the edges of the road.</p></div>
+      <div class="card"><h4>Reach the finish</h4><p>You earn coins, can collect up to 3 stars and unlock the next route.</p></div>
+    </div>
+    <figure><div class="phone"><img src="img/en/home.webp" alt="Home: CAMPAIGN, ENDLESS, GARAGE, SHOP and CONTROLS" loading="lazy"></div>
+      <figcaption>Home: Campaign, Endless, Garage, Shop and the controls switch.</figcaption></figure>
+  </div>
+</section>
+
+<section id="controls">
+  <p class="kicker">02 · Controls</p>
+  <h2>Two ways to drive</h2>
+  <p class="intro">Choose the mode on the home screen under <strong>CONTROLS</strong> (at the bottom) or from the pause menu. Switch any time.</p>
+  <div class="grid g2">
+    <div class="card accent" style="--c:var(--cyan)">
+      <span class="tag">Touch</span><h4>Slide your finger</h4>
+      <p>Put your finger anywhere on the screen and slide left or right: the car follows your finger. It's the most precise mode.</p>
+      <div class="demo" aria-hidden="true"><img class="car" src="img/sprites/player_car.webp" alt=""><span class="finger"></span></div>
+    </div>
+    <div class="card accent" style="--c:var(--pink)">
+      <span class="tag">Buttons</span><h4>On-screen arrows</h4>
+      <p>Hold the left or right arrow to steer. Great if you prefer fixed buttons.</p>
+      <div class="demo buttons" aria-hidden="true"><img class="car" src="img/sprites/player_car.webp" alt=""><div class="btns"><span>◀</span><span>▶</span></div></div>
+    </div>
+  </div>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card"><h4>Accelerate</h4><p>No need: the car speeds up by itself and goes faster as you move along the route.</p></div>
+    <div class="card"><h4>Pause</h4><p>The <strong>II</strong> button at the top left. The game also pauses by itself if you leave the app or get a call.</p></div>
+    <div class="card"><h4>Gamepad and keyboard</h4><p>You can play with a gamepad connected to your phone. On a keyboard: arrows to steer and <kbd>Esc</kbd> or <kbd>P</kbd> to pause.</p></div>
+  </div>
+</section>
+
+<section id="screen">
+  <p class="kicker">03 · The race screen</p>
+  <h2>What each indicator means</h2>
+  <div class="annot">
+    <div class="phone" style="position:relative">
+      <img src="img/en/race.webp" alt="Race screen with numbered indicators" loading="lazy">
+      <span class="pin" style="left:8%;top:4.3%">1</span>
+      <span class="pin" style="left:40%;top:4.3%">2</span>
+      <span class="pin" style="left:62%;top:4.6%">3</span>
+      <span class="pin" style="left:75%;top:8.4%">4</span>
+      <span class="pin" style="left:90%;top:8.4%">5</span>
+      <span class="pin" style="left:7%;top:38%">6</span>
+      <span class="pin" style="left:92.5%;top:38%">7</span>
+    </div>
+    <ol class="legend">
+      <li><span><strong>Pause.</strong> Continue, restart the route, go to the menu or change the controls.</span></li>
+      <li><span><strong>Score.</strong> 1 point per meter, +100 for each fuel can and +250 for each car you ram in Overdrive. The active multiplier (×2, ×1.5…) shows next to it.</span></li>
+      <li><span><strong>Speed</strong> in km/h. It rises by itself along the route.</span></li>
+      <li><span><strong>Streak.</strong> Three chevrons that light up with each fuel can in a row without crashing. At 3, Overdrive kicks in.</span></li>
+      <li><span><strong>Lives</strong> in the campaign (3 per session). Endless has no lives.</span></li>
+      <li><span><strong>Fuel.</strong> It drops non-stop. When it's low you'll see <strong>LOW FUEL</strong>.</span></li>
+      <li><span><strong>Route progress.</strong> The dot climbs toward the flag (the finish); below it you see the km driven and the total.</span></li>
+    </ol>
+  </div>
+  <div class="note"><strong>On-screen notices:</strong> during the race you'll see messages such as "OVERDRIVE!", "WIND &gt;&gt;&gt;", "SPUN OUT IN THE MUD!" or "SHIELD BROKEN!" so you know what's going on.</div>
+  <div class="shots-row">
+    <figure><div class="phone"><img src="img/en/pause.webp" alt="Pause menu with the star challenges" loading="lazy"></div><figcaption>The pause menu shows the route's 3 star challenges.</figcaption></figure>
+  </div>
+</section>
+
+<section id="fuel">
+  <p class="kicker">04 · Fuel</p>
+  <h2>The tank rules</h2>
+  <div class="split">
+    <div>
+      <p class="intro">Every race starts with a <strong>full tank</strong>, but fuel drains constantly. If it hits zero, the car slows down and stops: race over (in the campaign you can use a life to keep going).</p>
+      <div class="card item" style="--c:var(--orange)">
+        <div class="sprite"><img src="img/sprites/fuel_can.webp" alt="Fuel can"></div>
+        <div><h4>Fuel can</h4><p>Refills <strong>30%</strong> of the tank and gives <strong>+100 points</strong>. Each can in a row lights up one streak chevron.</p>
+          <div class="stat"><span>+30% tank</span><span>+100 points</span><span>+1 streak</span></div></div>
+      </div>
+      <h3>Tips</h3>
+      <ul>
+        <li><strong>Last-second save:</strong> if the car is stopping with an empty tank and you reach a can, you're saved and keep going.</li>
+        <li><strong>Surface matters:</strong> dirt, gravel and sand burn more fuel (see <a href="#road">Road and weather</a>).</li>
+        <li><strong>Crashing costs fuel:</strong> every crash with a car takes 25% of the tank.</li>
+        <li><strong>Helpers:</strong> the <a href="#powerups">Repair</a> power-up gives back 35%, the <a href="#powerups">Magnet</a> pulls cans toward you, and the Reserve Fuel Can and Reinforced Tank supplies give you margin.</li>
+      </ul>
+    </div>
+    <figure><div class="phone"><img src="img/en/dirt.webp" alt="Dirt route with a fuel can on the road" loading="lazy"></div><figcaption>The green gauge on the left is your fuel.</figcaption></figure>
+  </div>
+</section>
+
+<section id="crashes">
+  <p class="kicker">05 · Crashes and spin-outs</p>
+  <h2>What happens when you get hit</h2>
+  <div class="flow"><span class="node">You scrape a car</span><span class="arrow">→</span><span class="node">Spin-out (0.6 s)</span><span class="arrow">→</span><span class="node" style="border-color:var(--green)">Steer the other way: you recover</span><span class="arrow">or</span><span class="node" style="border-color:var(--red)">No reaction: crash</span></div>
+  <div class="grid g2">
+    <div class="card accent" style="--c:var(--green)"><span class="tag">Recovery</span><h4>Counter-steer</h4><p>When you scrape a car, yours spins out for <strong>0.6 seconds</strong>. Steer to the opposite side right then (slide or press the opposite arrow) to recover; you stay invulnerable for 1 second. The spin-out still breaks your streak.</p></div>
+    <div class="card accent" style="--c:var(--orange)"><span class="tag">Crash</span><h4>Car wrecked</h4><p>If you don't recover, or you get hit while already spinning, the car is wrecked: <strong>you lose 25% fuel</strong> and respawn in the middle after 1.2 s, with 2 s of invulnerability (the car blinks).</p></div>
+  </div>
+  <h3>What ends the race</h3>
+  <div class="grid g3">
+    <div class="card"><h4>The edges</h4><p>Touching the edge of the road means <strong>"YOU LEFT THE ROAD!"</strong>. Not even Overdrive protects you from the edges; the Shield does.</p></div>
+    <div class="card"><h4>Trucks</h4><p>Trucks don't forgive: touching one is <strong>"YOU HIT A TRUCK!"</strong>, with no spin-out chance.</p></div>
+    <div class="card"><h4>Empty tank</h4><p>The car stops: <strong>OUT OF FUEL</strong>.</p></div>
+  </div>
+  <div class="split rev" style="margin-top:18px">
+    <figure><div class="phone"><img src="img/en/continue.webp" alt="CONTINUE? window with your remaining lives" loading="lazy"></div></figure>
+    <div>
+      <h3 style="margin-top:0">Continue? (campaign only)</h3>
+      <p>When a campaign race ends you can <strong>USE A LIFE</strong> and keep going from the same spot, without losing distance or points. You can also <strong>RESTART</strong> the route from scratch (no life spent) or <strong>GIVE UP</strong>.</p>
+      <ul>
+        <li>You have <strong>3 lives per campaign session</strong>; they refill when you go back home and tap CAMPAIGN.</li>
+        <li>When they run out, the game uses the <strong>saved lives</strong> you bought in the Shop (1,000 coins each).</li>
+        <li>With no lives left you can buy one right there or <strong>watch an ad</strong> for +1 life (twice per play session).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="overdrive">
+  <p class="kicker">06 · Streak and Overdrive</p>
+  <h2>Three cans in a row = OVERDRIVE!</h2>
+  <div class="split">
+    <div>
+      <p class="intro">Grab <strong>3 fuel cans in a row without crashing or spinning out</strong> and Overdrive kicks in for <strong>6 seconds</strong>.</p>
+      <div class="streak" aria-label="Streak: 2 of 3"><i class="on"></i><i class="on"></i><i></i><b>2 / 3 · one more can</b></div>
+      <div class="grid g2" style="margin-top:12px">
+        <div class="card accent" style="--c:var(--cyan)"><h4>Turbo + invulnerable</h4><p>You go faster and traffic can't hurt you: <strong>ram the cars</strong> out of your way.</p></div>
+        <div class="card accent" style="--c:var(--gold)"><h4>Points ×2</h4><p>Everything is worth double, and each rammed car adds <strong>+250 points</strong>.</p></div>
+      </div>
+      <h3>What breaks the streak</h3>
+      <ul>
+        <li>Scraping a car (even if you recover from the spin-out) or crashing.</li>
+        <li>If a boss steals a can, that one doesn't count.</li>
+        <li>Letting a can go by does <strong>not</strong> break it: it just doesn't add up.</li>
+      </ul>
+      <div class="note" style="--c:var(--pink)"><strong>Careful:</strong> the edges of the road are still deadly in Overdrive.</div>
+      <p>To make it last longer, upgrade your car's <strong>Overdrive</strong> stat in the <a href="#garage">Garage</a> (+10% duration and ramming power per level). The <strong>Streak Charge</strong> supply leaves you one can away from Overdrive at the start.</p>
+    </div>
+    <figure><div class="phone"><img src="img/en/overdrive.webp" alt="Overdrive active: the car glows and the score shows ×2" loading="lazy"></div><figcaption>In Overdrive the car glows and the score shows ×2.</figcaption></figure>
+  </div>
+</section>
+
+<section id="traffic">
+  <p class="kicker">07 · Traffic</p>
+  <h2>Know the other cars</h2>
+  <div class="grid g2">
+    <div class="card item" style="--c:var(--cyan)"><div class="sprite tall"><img src="img/sprites/civil_car.webp" alt="Civilian car"></div><div><h4>Civilian</h4><p>Sticks to its lane and brakes if there's a car ahead. Easy to overtake.</p></div></div>
+    <div class="card item" style="--c:var(--orange)"><div class="sprite tall"><img src="img/sprites/erratic_car.webp" alt="Erratic car"></div><div><h4>Erratic</h4><p>Changes lanes every 1 to 2.5 seconds and overtakes others. Don't relax while passing it.</p></div></div>
+    <div class="card item" style="--c:var(--red)"><div class="sprite tall"><img src="img/sprites/truck.webp" alt="Truck"></div><div><h4>Truck</h4><p>Slow and huge. <strong>Touching it ends the race</strong> instantly.</p></div></div>
+    <div class="card item" style="--c:var(--purple)"><div class="sprite tall"><img src="img/sprites/patrol_car.webp" alt="Rival patrol"></div><div><h4>Rival patrol</h4><p>When it sees you nearby, <strong>it chases you</strong> and tries to cut you off.</p></div></div>
+  </div>
+  <p style="margin-top:12px">Cars slower than you move down the screen (you overtake them); faster ones move up and pull away. Later routes and the OVERDRIVE difficulty bring more erratic cars, trucks and patrols.</p>
+</section>
+
+<section id="powerups">
+  <p class="kicker">08 · Power-ups</p>
+  <h2>Seven helpers on the road</h2>
+  <p class="intro">Power-ups appear on the asphalt. Drive over them to pick them up. Which ones show up, and how often, depends on each route; the active one is shown at the top of the screen.</p>
+  <div class="grid g2">
+    <div class="card item" style="--c:var(--cyan)"><div class="sprite"><img src="img/sprites/shield.webp" alt="Shield"></div><div><h4>Shield</h4><p>Absorbs <strong>1 hit</strong>: a crash, a spin-out, the edge of the road or even a truck. When it breaks you're invulnerable for 1.2 s.</p><div class="stat"><span>1 hit</span></div></div></div>
+    <div class="card item" style="--c:var(--red)"><div class="sprite"><img src="img/sprites/magnet.webp" alt="Magnet"></div><div><h4>Magnet</h4><p>Pulls nearby fuel cans toward you for <strong>7 seconds</strong>.</p><div class="stat"><span>7 s</span><span>wide radius</span></div></div></div>
+    <div class="card item" style="--c:var(--orange)"><div class="sprite"><img src="img/sprites/nitro.webp" alt="Nitro"></div><div><h4>Nitro</h4><p>A <strong>30%</strong> speed boost for 2.5 s, <strong>+300 points</strong> on pickup and ×1.5 points while it lasts.</p><div class="stat"><span>2.5 s</span><span>+300</span><span>×1.5</span></div></div></div>
+    <div class="card item" style="--c:var(--purple)"><div class="sprite"><img src="img/sprites/slow_mo.webp" alt="Slow motion"></div><div><h4>Slow motion</h4><p>The road and traffic run at <strong>55%</strong> speed for 4 s, but you steer just as fast.</p><div class="stat"><span>4 s</span><span>55%</span></div></div></div>
+    <div class="card item" style="--c:var(--green)"><div class="sprite"><img src="img/sprites/repair.webp" alt="Repair"></div><div><h4>Repair</h4><p>Gives back <strong>35%</strong> of the tank and cleans nearby oil slicks.</p><div class="stat"><span>+35% tank</span></div></div></div>
+    <div class="card item" style="--c:var(--gold)"><div class="sprite"><img src="img/sprites/score_boost.webp" alt="Points ×"></div><div><h4>Points ×</h4><p><strong>×2</strong> points for 8 s. It stacks with Overdrive.</p><div class="stat"><span>8 s</span><span>×2</span></div></div></div>
+    <div class="card item" style="--c:var(--pink)"><div class="sprite"><img src="img/sprites/shockwave.webp" alt="Shockwave"></div><div><h4>Shockwave</h4><p>A pulse that <strong>pushes the cars around you</strong> far away.</p><div class="stat"><span>instant</span></div></div></div>
+  </div>
+</section>
+
+<section id="road">
+  <p class="kicker">09 · Road and weather</p>
+  <h2>Every route has its own character</h2>
+  <h3>Surfaces</h3>
+  <div class="scroll-x"><table class="table">
+    <tr><th>Surface</th><th>Fuel use</th><th>Grip</th><th>Speed</th></tr>
+    <tr><td><strong>Asphalt</strong></td><td>normal</td><td>100%</td><td>100%</td></tr>
+    <tr><td><strong>Dirt</strong></td><td>+30%</td><td>85%</td><td>92%</td></tr>
+    <tr><td><strong>Gravel</strong></td><td>+25%</td><td>80%</td><td>94%</td></tr>
+    <tr><td><strong>Sand</strong></td><td>+45%</td><td>75%</td><td>88%</td></tr>
+  </table></div>
+  <p>With less grip the car carries more momentum: start turning earlier. On dirt, gravel and sand the car also shakes.
+    <strong>Rain on dirt = mud</strong>: if you steer hard for too long, you spin out ("SPUN OUT IN THE MUD!").</p>
+  <h3>Weather</h3>
+  <div class="grid g4">
+    <figure><div class="phone"><img src="img/en/rain.webp" alt="Rain" loading="lazy"></div><figcaption><strong>Rain:</strong> less grip and longer spin-outs.</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/fog.webp" alt="Fog" loading="lazy"></div><figcaption><strong>Fog:</strong> hides distant traffic. Headlights help.</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/snow.webp" alt="Snow" loading="lazy"></div><figcaption><strong>Snow:</strong> the road is slippery. Drive smoothly.</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/dirt.webp" alt="Dirt road in the desert" loading="lazy"></div><figcaption><strong>Dirt:</strong> more fuel use and shaking.</figcaption></figure>
+  </div>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card"><h4>Wind</h4><p>Every few seconds a gust pushes the car sideways. The notice tells you which way: counter it by steering the other way.</p></div>
+    <div class="card"><h4>Night</h4><p>You only see what your headlights and the traffic's light up.</p></div>
+    <div class="card"><h4>Curves and narrowings</h4><p>The road bends and some stretches close lanes. Watch the edges.</p></div>
+  </div>
+</section>
+
+<section id="campaign">
+  <p class="kicker">10 · Campaign</p>
+  <h2>10 cities, 70 routes</h2>
+  <div class="split">
+    <div>
+      <p class="intro">Every city has <strong>7 routes</strong>: six races to a finish line and, at the end, the <strong>duel against its boss</strong>. Routes unlock in order: finishing one opens the next.</p>
+      <ul>
+        <li><strong>Sun Harbor is free.</strong> The other 9 cities can be bought one by one or all together with the <a href="#shop">City Pass</a>.</li>
+        <li>Each route pays <strong>coins</strong> the first time you finish it (from 50 to over 1,000, depending on the city and route). Replays pay 25%.</li>
+        <li>The first time you beat a boss you win <strong>its car and +1 diamond</strong>, and you see a story scene.</li>
+        <li>Story scenes you've already seen can be replayed with the book icon on the Campaign screen.</li>
+      </ul>
+      <h3>Stars</h3>
+      <p>Each route has <strong>3 challenges</strong>; each one you complete gives a star. You see them in the pause menu and the results. Some examples:</p>
+      <div class="grid g2">
+        <div class="card"><ul><li>No scrapes with cars</li><li>No spin-outs</li><li>Without using lives</li><li>Trigger Overdrive</li><li>Ram cars in Overdrive</li><li>Score X points</li></ul></div>
+        <div class="card"><ul><li>Finish with X% fuel</li><li>Don't miss a single fuel can</li><li>Collect X power-ups</li><li>Cross the mud without spinning out</li><li>Never break the streak</li><li>Defeat the boss in under X s</li></ul></div>
+      </div>
+      <p style="margin-top:12px">With all <strong>3 stars</strong> on a route you unlock its track in the <strong>Soundtrack</strong> (the music-note button on the home screen).</p>
+    </div>
+    <div>
+      <figure><div class="phone"><img src="img/en/campaign.webp" alt="Campaign: Sun Harbor route list" loading="lazy"></div><figcaption>The city's routes, with their stars and a lock on the ones still to come.</figcaption></figure>
+    </div>
+  </div>
+  <h3>Before every route: get ready</h3>
+  <div class="split rev">
+    <figure><div class="phone"><img src="img/en/loadout.webp" alt="Preparation screen: difficulty, car and supplies" loading="lazy"></div></figure>
+    <div>
+      <p>On the preparation screen you choose the <a href="#difficulty">difficulty</a>, switch <strong>car</strong> with the arrows (you see how it handles asphalt, rain, snow and dirt) and equip up to <strong>2 supplies</strong>. Each equipped supply is used up when you start.</p>
+      <p>Then tap <strong>LET'S RACE!</strong></p>
+    </div>
+  </div>
+  <h3>Results</h3>
+  <div class="split rev">
+    <figure><div class="phone"><img src="img/en/results.webp" alt="Results: ROUTE CLEARED!, stars, score and coins" loading="lazy"></div></figure>
+    <div>
+      <p>When you cross the finish you see your score, whether it's a <strong>new record</strong>, the distance, the coins you earned and which star challenges you completed.</p>
+      <p>With <strong>▶ AD ×2</strong> you can watch an optional ad to double that race's coins.</p>
+    </div>
+  </div>
+</section>
+
+<section id="bosses">
+  <p class="kicker">11 · Bosses</p>
+  <h2>Each city's final duel</h2>
+  <div class="split">
+    <div>
+      <p class="intro">The boss route has no finish line and no regular traffic: just you and the rival. At the top you see its name and, on the right, its fuel and its <strong>edge hits</strong>.</p>
+      <div class="grid g2">
+        <div class="card accent" style="--c:var(--pink)"><h4>Way 1: push it into the edges</h4><p>Bump the rival from the side to slam it into the edge of the road. Each slam counts as a <strong>hit</strong>; with enough hits (3 for the first bosses) it's destroyed.</p></div>
+        <div class="card accent" style="--c:var(--orange)"><h4>Way 2: run it out of fuel</h4><p>The rival burns fuel too and goes for fuel cans. Take them first and it will stop.</p></div>
+      </div>
+      <h3>Bosses learn</h3>
+      <p>Each city's boss is tougher than the last. The later ones add tricks:</p>
+      <ul>
+        <li><strong>Rage:</strong> after a few hits it gets faster and more aggressive.</li>
+        <li><strong>Dodges Overdrive:</strong> it races ahead when you trigger it.</li>
+        <li><strong>Steals fuel cans:</strong> it goes for the one closest to you and breaks your streak.</li>
+        <li><strong>Oil slicks:</strong> drive over one and you spin out. Repair and the Traffic-Clearing Pulse clean them.</li>
+        <li><strong>Self-repair:</strong> if it goes a while without being hit, it recovers one hit.</li>
+        <li><strong>Escorts:</strong> it calls cars to protect it.</li>
+      </ul>
+    </div>
+    <figure><div class="phone"><img src="img/en/boss.webp" alt="Boss duel in the canyon" loading="lazy"></div><figcaption>Duel against The Jackal in Sunset Canyon.</figcaption></figure>
+  </div>
+  <h3>The cities and their bosses</h3>
+  <div class="grid g3" id="cities">
+    <div class="city"><img src="img/cities/city_puerto_sol.webp" alt="Sun Harbor" loading="lazy"><div class="b"><h4>Sun Harbor</h4>
+      <div class="meta">City 1 · 7 routes · Free</div>
+      <div class="boss"><img src="img/sprites/boss_cazador.webp" alt="">Boss: <strong>The Hunter</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_neo_metropolis.webp" alt="Neo-Metropolis" loading="lazy"><div class="b"><h4>Neo-Metropolis</h4>
+      <div class="meta">City 2 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_sombra.webp" alt="">Boss: <strong>The Shadow</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_canon_sol_poniente.webp" alt="Sunset Canyon" loading="lazy"><div class="b"><h4>Sunset Canyon</h4>
+      <div class="meta">City 3 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_chacal.webp" alt="">Boss: <strong>The Jackal</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_cumbre_helada.webp" alt="Frozen Peak" loading="lazy"><div class="b"><h4>Frozen Peak</h4>
+      <div class="meta">City 4 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_escarcha.webp" alt="">Boss: <strong>The Frost</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_bahia_tormenta.webp" alt="Storm Bay" loading="lazy"><div class="b"><h4>Storm Bay</h4>
+      <div class="meta">City 5 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_almirante.webp" alt="">Boss: <strong>The Admiral</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_selva_esmeralda.webp" alt="Emerald Jungle" loading="lazy"><div class="b"><h4>Emerald Jungle</h4>
+      <div class="meta">City 6 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_jaguar.webp" alt="">Boss: <strong>The Jaguar</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_valle_volcanes.webp" alt="Volcano Valley" loading="lazy"><div class="b"><h4>Volcano Valley</h4>
+      <div class="meta">City 7 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_forjador.webp" alt="">Boss: <strong>The Forgemaster</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_distrito_subterraneo.webp" alt="Underground District" loading="lazy"><div class="b"><h4>Underground District</h4>
+      <div class="meta">City 8 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_espectro.webp" alt="">Boss: <strong>The Specter</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_costa_dorada.webp" alt="Golden Coast" loading="lazy"><div class="b"><h4>Golden Coast</h4>
+      <div class="meta">City 9 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_as.webp" alt="">Boss: <strong>The Ace</strong></div></div></div>
+    <div class="city"><img src="img/cities/city_megalopolis_futura.webp" alt="Future Megalopolis" loading="lazy"><div class="b"><h4>Future Megalopolis</h4>
+      <div class="meta">City 10 · 7 routes · US$ 1.99</div>
+      <div class="boss"><img src="img/sprites/boss_emperador.webp" alt="">Boss: <strong>The Emperor</strong></div></div></div>
+  </div>
+</section>
+
+<section id="endless">
+  <p class="kicker">12 · Endless</p>
+  <h2>Infinite distance and a worldwide ranking</h2>
+  <p class="intro">Endless has no finish line: you drive until you run out of fuel or crash, and your best score goes into the ranking. There are no lives (each record is a single run) and it's always played on <strong>DRIVER</strong> difficulty so the ranking stays fair.</p>
+  <div class="grid g3">
+    <div class="card accent" style="--c:var(--cyan)"><span class="tag">Always available</span><h4>Classic Track</h4><p>The original endless road. Your record here is the one in the worldwide ranking.</p></div>
+    <div class="card accent" style="--c:var(--pink)"><span class="tag">From 2 routes</span><h4>Infinite Mix</h4><p>Switches route every <strong>3 km</strong>, mixing the routes you've already finished in the Campaign.</p></div>
+    <div class="card accent" style="--c:var(--gold)"><span class="tag">Per route</span><h4>Campaign routes</h4><p>Any route you've finished, now without a finish line. Filter by city.</p></div>
+  </div>
+  <div class="shots-row" style="margin-top:18px">
+    <figure><div class="phone"><img src="img/en/ranked_modes.webp" alt="Endless modes" loading="lazy"></div><figcaption>ROUTES tab: modes and available routes.</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/leaderboard.webp" alt="Worldwide ranking" loading="lazy"></div><figcaption>RANKING tab: Local or Global and your world rank.</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/ranked_results.webp" alt="Endless results with the daily bonus" loading="lazy"></div><figcaption>The results show your daily coin bonus.</figcaption></figure>
+  </div>
+  <h3>Coins in Endless</h3>
+  <ul>
+    <li>You earn <strong>25 coins per km</strong>.</li>
+    <li><strong>Daily bonus:</strong> the first <strong>1,500 coins</strong> each day are paid in full; after that, 20%. The results tell you how much bonus is left ("Daily bonus: X more coins at full rate"). It resets every day.</li>
+    <li>The optional <strong>×2 coins</strong> ad can be used up to <strong>3 times a day</strong> in Endless.</li>
+  </ul>
+  <h3>Your tag and the ranking</h3>
+  <ul>
+    <li>You start with a driver tag. Change it with <strong>EDIT TAG</strong>: 3 to 14 characters (letters, numbers, <code>_</code> or <code>-</code>).</li>
+    <li>Every tag is <strong>unique worldwide</strong>. If it's taken, the game suggests alternatives. Some words aren't allowed.</li>
+    <li>You can change it up to <strong>3 times a day</strong>, and you need an internet connection.</li>
+    <li>Offline you lose nothing: your record is sent when you're back online.</li>
+    <li>Offensive tag? Tap it in the ranking: <strong>REPORT TAG</strong> or <strong>HIDE THIS DRIVER</strong> (only for you).</li>
+  </ul>
+</section>
+
+<section id="difficulty">
+  <p class="kicker">13 · Difficulty</p>
+  <h2>Cruise, Driver or Overdrive</h2>
+  <p class="intro">Pick the campaign difficulty on each route's preparation screen or in Settings. Every route keeps its character: difficulty only adjusts the intensity.</p>
+  <div class="scroll-x"><table class="table">
+    <tr><th></th><th style="color:var(--green)">Cruise</th><th style="color:var(--cyan)">Driver</th><th style="color:var(--pink)">Overdrive</th></tr>
+    <tr><td><strong>For</strong></td><td>Relaxing or learning</td><td>The original experience</td><td>Experts</td></tr>
+    <tr><td><strong>Speed</strong></td><td>−12%</td><td>normal</td><td>+10%</td></tr>
+    <tr><td><strong>Traffic</strong></td><td>less, and half as dangerous</td><td>normal</td><td>more, with 50% more dangerous cars</td></tr>
+    <tr><td><strong>Fuel use</strong></td><td>−15%</td><td>normal</td><td>+15%</td></tr>
+    <tr><td><strong>Weather and terrain</strong></td><td>less slippery</td><td>normal</td><td>more slippery</td></tr>
+    <tr><td><strong>Bosses</strong></td><td>easier</td><td>normal</td><td>tougher</td></tr>
+    <tr><td><strong>Coins per route</strong></td><td>35%</td><td>100%</td><td>100%</td></tr>
+  </table></div>
+  <p>If you change it mid-race (from the pause menu), it applies to the next race. Endless is always played on Driver.</p>
+</section>
+
+<section id="garage">
+  <p class="kicker">14 · Garage</p>
+  <h2>Cars, upgrades and style</h2>
+  <div class="split">
+    <div>
+      <p class="intro">In the Garage you choose which car to race with. Each car has its own stats and its own behavior on each terrain (asphalt, rain, snow and dirt).</p>
+      <div class="grid g3">
+        <div class="card"><h4>Starter</h4><p>The <strong>Interceptor RF</strong>, your trusty car.</p></div>
+        <div class="card"><h4>Bosses (10)</h4><p>Won by beating each boss for the first time.</p></div>
+        <div class="card"><h4>Exclusive (20)</h4><p>Bought with coins, from <span class="coin">2,500</span> to <span class="coin">45,000</span>.</p></div>
+      </div>
+      <p style="margin-top:12px">There are also <strong>Packs</strong>: collector cars bought in the Shop (for example Retro 80s, with 12 cars). Find them with the <strong>Packs</strong> filter.</p>
+      <h3>Stats</h3>
+      <p><strong>Speed</strong> · <strong>Acceleration</strong> · <strong>Handling</strong> · <strong>Efficiency</strong> (fuel) · <strong>Overdrive</strong> (duration and ramming).</p>
+    </div>
+    <figure><div class="phone"><img src="img/en/garage.webp" alt="Garage with the car list" loading="lazy"></div></figure>
+  </div>
+  <h3>Upgrades (with diamonds)</h3>
+  <div class="split rev">
+    <figure><div class="phone"><img src="img/en/garage_detail.webp" alt="Car sheet with stats and upgrades" loading="lazy"></div></figure>
+    <div>
+      <p>Each car has 4 upgrades of its own, from <strong>level 1 to 5</strong>. Leveling up costs <span class="dia">1</span>, <span class="dia">2</span>, <span class="dia">3</span> and <span class="dia">4</span> diamonds (10 per fully upgraded stat).</p>
+      <div class="scroll-x"><table class="table">
+        <tr><th>Upgrade</th><th>What it improves</th><th>Per level</th></tr>
+        <tr><td><strong>Engine</strong></td><td>Top speed and acceleration</td><td>+4%</td></tr>
+        <tr><td><strong>Grip</strong></td><td>Handling and less sliding in rain, snow and dirt</td><td>+6%</td></tr>
+        <tr><td><strong>Tank</strong></td><td>Fuel efficiency</td><td>+6%</td></tr>
+        <tr><td><strong>Overdrive</strong></td><td>Duration and ramming power</td><td>+10%</td></tr>
+      </table></div>
+      <h3>Style (with coins)</h3>
+      <p>Bought once and equipped per car:</p>
+      <ul>
+        <li><strong>Paint</strong> (8 colors, up to <span class="coin">3,000</span>).</li>
+        <li><strong>Trail</strong>: shows during Overdrive (6 styles, including Rainbow).</li>
+        <li><strong>Headlights</strong>: the beam color; most noticeable at night and in fog.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="shop">
+  <p class="kicker">15 · Shop</p>
+  <h2>Six tabs</h2>
+  <p class="intro">Open the Shop from the home screen. Real-money prices are shown in your local currency (here, for reference, in US$).</p>
+  <div class="shots-row">
+    <figure><div class="phone"><img src="img/en/shop_coins.webp" alt="Shop: coins and remove ads" loading="lazy"></div><figcaption>Coins</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/shop_diamonds.webp" alt="Shop: diamonds" loading="lazy"></div><figcaption>Diamonds</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/shop_supplies.webp" alt="Shop: supplies" loading="lazy"></div><figcaption>Supplies</figcaption></figure>
+    <figure><div class="phone"><img src="img/en/shop_cities.webp" alt="Shop: cities and City Pass" loading="lazy"></div><figcaption>Cities</figcaption></figure>
+  </div>
+  <div class="scroll-x"><table class="table">
+    <tr><th>Tab</th><th>What's inside</th><th>Price</th></tr>
+    <tr><td><strong>Coins</strong></td><td>Remove ads (no banners or ads between routes; reward ads stay optional)</td><td class="usd">US$ 2.99</td></tr>
+    <tr><td></td><td>5,000 · 15,000 · 40,000 coins</td><td class="usd">US$ 0.99 · 2.99 · 6.99</td></tr>
+    <tr><td><strong>Diamonds</strong></td><td>5 · 15 · 40 diamonds</td><td class="usd">US$ 1.99 · 4.99 · 9.99</td></tr>
+    <tr><td><strong>Lives</strong></td><td>Extra life: saved and used when the session's 3 run out</td><td class="coin">1,000 coins</td></tr>
+    <tr><td><strong>Supplies</strong></td><td>Single-use helpers you equip before a route (see below)</td><td class="coin">350 – 550 coins</td></tr>
+    <tr><td><strong>Cities</strong></td><td>Each city: 7 routes, its boss, the car it awards and +1 diamond</td><td class="usd">US$ 1.99</td></tr>
+    <tr><td></td><td><strong>City Pass:</strong> all 9 cities (save 44%)</td><td class="usd">US$ 9.99</td></tr>
+    <tr><td><strong>Packs</strong></td><td>Collector car packs, for example Retro 80s (12 cars). They download by themselves when you're online.</td><td class="usd">US$ 4.99</td></tr>
+  </table></div>
+  <h3>Supplies</h3>
+  <div class="grid g2">
+    <div class="card"><span class="tag" style="--c:var(--green)">Automatic</span><h4>Starting Shield · <span class="coin">400</span></h4><p>Start with a shield that absorbs 1 hit.</p></div>
+    <div class="card"><span class="tag" style="--c:var(--green)">Automatic</span><h4>Streak Charge · <span class="coin">450</span></h4><p>Start with 2 of 3 streak chevrons: one fuel can away from Overdrive.</p></div>
+    <div class="card"><span class="tag" style="--c:var(--green)">Automatic</span><h4>Reinforced Tank · <span class="coin">350</span></h4><p>Burn 20% less fuel for the whole route.</p></div>
+    <div class="card"><span class="tag" style="--c:var(--pink)">In-race button</span><h4>Emergency Nitro · <span class="coin">500</span></h4><p>A speed boost and brief invulnerability.</p></div>
+    <div class="card"><span class="tag" style="--c:var(--pink)">In-race button</span><h4>Reserve Fuel Can · <span class="coin">400</span></h4><p>Instantly refills 35% of the tank.</p></div>
+    <div class="card"><span class="tag" style="--c:var(--pink)">In-race button</span><h4>Traffic-Clearing Pulse · <span class="coin">550</span></h4><p>Pushes nearby cars away and clears oil.</p></div>
+  </div>
+  <div class="note"><strong>New phone?</strong> Tap <strong>RESTORE PURCHASES</strong> at the bottom of the Shop to get back your non-consumable purchases: cities, City Pass, Remove ads and packs.</div>
+</section>
+
+<section id="economy">
+  <p class="kicker">16 · Coins, diamonds and ads</p>
+  <h2>What each one is for</h2>
+  <div class="grid g2">
+    <div class="card accent" style="--c:var(--gold)"><h4 style="color:var(--gold)">Coins</h4>
+      <p><strong>Earned by:</strong> finishing campaign routes, racing in Endless (25 per km), doubling them with an ad, or buying them.</p>
+      <p><strong>Spent on:</strong> exclusive cars, paint, trails and headlights, extra lives and supplies.</p></div>
+    <div class="card accent" style="--c:var(--cyan)"><h4 style="color:var(--cyan)">Diamonds</h4>
+      <p><strong>Earned by:</strong> +1 the first time you beat each boss (10 in total), or in the Shop.</p>
+      <p><strong>Spent on:</strong> each car's upgrades (Engine, Grip, Tank and Overdrive).</p></div>
+  </div>
+  <h3>Ads</h3>
+  <ul>
+    <li><strong>Banners</strong> on some menus (never during a race).</li>
+    <li><strong>Ads between routes:</strong> never in your first 2 races, at most 1 every 3 routes and at least 2.5 minutes apart.</li>
+    <li><strong>Reward ads, always optional:</strong> ×2 coins on the results screen and +1 life when you have none left (2 per session).</li>
+    <li>With <strong>Remove ads</strong>, banners and ads between routes disappear; reward ads stay available if you want them.</li>
+  </ul>
+</section>
+
+<section id="settings">
+  <p class="kicker">17 · Settings</p>
+  <h2>Make the game yours</h2>
+  <div class="split">
+    <div>
+      <p class="intro">Open Settings with the gear on the home screen (or from the pause menu).</p>
+      <ul>
+        <li><strong>Music, Effects and Engine:</strong> separate volume for each sound.</li>
+        <li><strong>Graphics:</strong> <em>Quality</em> (all effects) or <em>Performance</em> (for modest phones or to save battery).</li>
+        <li><strong>Vibration:</strong> on or off, with a button to test it.</li>
+        <li><strong>Difficulty:</strong> Cruise, Driver or Overdrive.</li>
+        <li><strong>Language:</strong> Español or English.</li>
+        <li><strong>Game manual:</strong> opens this guide.</li>
+        <li><strong>Rate Overdrive</strong>, <strong>Privacy options</strong> (if they apply to you) and <strong>Credits and licenses</strong>.</li>
+      </ul>
+      <p>The <strong>controls</strong> (Touch or Buttons) are switched on the home screen and in the pause menu.</p>
+    </div>
+    <div class="shots-row" style="margin:0">
+      <figure><div class="phone"><img src="img/en/settings.webp" alt="Settings: volume and graphics" loading="lazy"></div></figure>
+      <figure><div class="phone"><img src="img/en/settings_more.webp" alt="Settings: difficulty, language and game manual" loading="lazy"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <p class="kicker">18 · FAQ</p>
+  <h2>Common questions</h2>
+  <details><summary>Do I need internet to play?</summary><p>No. Only for the worldwide ranking, changing your tag, downloading car packs and making purchases. Offline, your records are sent later.</p></details>
+  <details><summary>Is my progress saved?</summary><p>Yes, on your phone. Uninstalling the game deletes it; non-consumable purchases come back with RESTORE PURCHASES.</p></details>
+  <details><summary>Why can't I play a route in Endless?</summary><p>Endless only lists the routes you've already finished in the Campaign. Infinite Mix opens once you've finished 2 routes.</p></details>
+  <details><summary>I ran out of lives in the campaign.</summary><p>You can restart the route (no life spent), buy a life for 1,000 coins, watch an ad for +1 life, or go back home: tapping CAMPAIGN starts a new session with 3 lives.</p></details>
+  <details><summary>How do I get more diamonds?</summary><p>By beating each boss for the first time (+1) or in the Shop.</p></details>
+  <details><summary>I lost my purchases when I changed phones.</summary><p>Sign in with the same Google Play or Apple account and tap RESTORE PURCHASES at the bottom of the Shop.</p></details>
+</section>
+</main>
+</div>
+
+<footer><div class="bar">
+  <span>© Nuvyro Games · Overdrive</span>
+  <a href="/">Home</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms</a><a href="./" hreflang="es">Manual en español</a>
+</div></footer>
+<script src="manual.js" defer></script>
+</body>
+</html>
