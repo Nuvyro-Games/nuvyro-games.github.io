@@ -25,6 +25,7 @@ Store-required pages (static files in `public/`, copied as-is to `dist/`):
 
 - Overdrive privacy policy (ES/EN): https://nuvyro-games.github.io/games/overdrive/privacy.html
   (the old URL `/privacy/overdrive/` redirects there).
+- Hyperwing privacy policy (ES/EN): https://nuvyro-games.github.io/games/hyperwing/privacy.html
 - `app-ads.txt` (AdMob, publisher `pub-1574538615730500`): `public/app-ads.txt` → https://nuvyro-games.github.io/app-ads.txt
 - Overdrive game manual (how to play), static HTML + CSS + JS in `public/games/overdrive/manual/`:
   Spanish https://nuvyro-games.github.io/games/overdrive/manual/ · English https://nuvyro-games.github.io/games/overdrive/manual/en.html.
